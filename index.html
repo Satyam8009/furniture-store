@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Furniture and Electronics Store</title>
+  <title>Zeeshan Furniture & Electronics | Ayodhya</title>
   <style>
     * {
       margin: 0;
@@ -14,7 +14,7 @@
       width: 100%;
       height: 100%;
       overflow: hidden;
-      background-color: #ffffff;
+      background-color: #fbf7f2;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
     #siteFrame {
@@ -23,46 +23,42 @@
       border: none;
       display: block;
     }
-    /* Medo Badge ko cover karne wala Floating Button */
-    .store-action-btn {
+    /* Website ki Maroon Theme se match karta hua WhatsApp Button */
+    .whatsapp-btn {
       position: fixed;
       bottom: 14px;
       right: 14px;
-      min-width: 185px;
-      height: 46px;
+      min-width: 165px;
+      height: 44px;
       padding: 0 18px;
-      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      background-color: #6B1D24; /* Website ka exact Maroon color */
+      border: 1.5px solid #f5ebe0;
       color: #ffffff;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       text-decoration: none;
-      border-radius: 50px;
+      border-radius: 8px; /* Website ke buttons jaisa square-rounded look */
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
       z-index: 99999;
       cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .store-action-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.45);
     }
   </style>
 </head>
 <body>
 
-  <iframe id="siteFrame" title="Furniture and Electronics Website" allowfullscreen></iframe>
+  <iframe id="siteFrame" title="Zeeshan Furniture and Electronics" allowfullscreen></iframe>
 
-  <a href="#enquire" class="store-action-btn">
+  <!-- Click karne par seedha client ke number par WhatsApp khulega -->
+  <a href="https://wa.me." target="_blank" class="whatsapp-btn">
     <span>💬</span>
-    <span>Enquire Now</span>
+    <span>WhatsApp Us</span>
   </a>
 
   <script>
-    // Subdomain link ko safe tarike se load karne ke liye
     const sub = "app-gno1sz3h68zl";
     const domain = "appmedo.com";
     document.getElementById("siteFrame").src = "https://" + sub + "." + domain;
